@@ -1,3 +1,6 @@
+# Articulating design
+_What is different about articulating design? Who are we talking to, and in what contexts, and to what end? How do we think about what we show, what we say, and how we respond? How can we understand this kind of presentation as a learned skill and not an inborn "talent"? What communication concepts and frameworks can be most helpful, and when?_
+
 Who are we presenting to? And why?
 - What is a 'stakeholder'?
 - Different stakeholders, different roles
