@@ -1,4 +1,4 @@
-# Articulating design
+## Articulating design
 _What is different about articulating design? Who are we talking to, and in what contexts, and to what end? How do we think about what we show, what we say, and how we respond? How can we understand this kind of presentation as a learned skill and not an inborn "talent"? What communication concepts and frameworks can be most helpful, and when?_
 
 Who are we presenting to? And why?
@@ -26,3 +26,12 @@ How do we present?
 - Using your body and your voice
 - Being in the present, reading the room
 - How do you know when your point has been made?
+
+### Reading and watching
+* [Articulating Design Decisions (book)](https://www.oreilly.com/library/view/articulating-design-decisions/9781492079217/?_gl=1*v5yjet*_ga*NzE2MDY0NjM3LjE3MzY4ODI4NjU.*_ga_092EL089CH*MTczNjg4Mjg2NC4xLjEuMTczNjg4Mjg4MC40NC4wLjA.)
+* [Think Fast, Talk Smart: Communication Techniques (video)](https://www.youtube.com/watch?v=HAnw168huqA)
+* [You Have Been Lied To / Mike Monteiro (video)](https://talks.ui-patterns.com/videos/you-have-been-lied-to-mike-monteiro)
+* [Pyramid Principle (video)](https://www.youtube.com/watch?v=1y15zjp47KQ)
+* [Supercommunicators / Charles Duhigg (book)](https://www.amazon.com/Supercommunicators-Unlock-Secret-Language-Connection/dp/0593862066/ref=asc_df_0593862066?mcid=1615aeedb88433be96058122fb9c361c&hvocijid=9620069448760238148-0593862066-&hvexpln=73&tag=hyprod-20&linkCode=df0&hvadid=721245378154&hvpos=&hvnetw=g&hvrand=9620069448760238148&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9060351&hvtargid=pla-2281435179098&psc=1)
+
+
