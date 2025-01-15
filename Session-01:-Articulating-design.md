@@ -33,5 +33,7 @@ How do we present?
 * [You Have Been Lied To / Mike Monteiro (video)](https://talks.ui-patterns.com/videos/you-have-been-lied-to-mike-monteiro)
 * [Pyramid Principle (video)](https://www.youtube.com/watch?v=1y15zjp47KQ)
 * [Supercommunicators / Charles Duhigg (book)](https://www.amazon.com/Supercommunicators-Unlock-Secret-Language-Connection/dp/0593862066/ref=asc_df_0593862066?mcid=1615aeedb88433be96058122fb9c361c&hvocijid=9620069448760238148-0593862066-&hvexpln=73&tag=hyprod-20&linkCode=df0&hvadid=721245378154&hvpos=&hvnetw=g&hvrand=9620069448760238148&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9060351&hvtargid=pla-2281435179098&psc=1)
+* [How Not to Pitch a Billionaire / Alex Blumberg (podcast)](https://gimletmedia.com/shows/startup/6nh3zg/gimlet-1-how-not-to-pitch-a-billionaire)
+* [How to Present in Person / Juliette Cezzar (transcript of Zoom talk for Parsons students)](https://docs.google.com/document/d/1JL3-qLtTZMpZV4fFKv7st3JmaR0S6aXKbV6miXCCuOc/edit?tab=t.0)
 
 
