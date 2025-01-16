@@ -36,4 +36,14 @@ How do we present?
 * [How Not to Pitch a Billionaire / Alex Blumberg (podcast)](https://gimletmedia.com/shows/startup/6nh3zg/gimlet-1-how-not-to-pitch-a-billionaire)
 * [How to Present in Person / Juliette Cezzar (transcript of Zoom talk for Parsons students)](https://docs.google.com/document/d/1JL3-qLtTZMpZV4fFKv7st3JmaR0S6aXKbV6miXCCuOc/edit?tab=t.0)
 
+* [Sonos CEO Patrick Spence steps down after disastrous app launch](https://www.theverge.com/2025/1/13/24342179/sonos-ceo-patrick-spence-resignation-reason-app)
+* [Stakeholder Analysis from the International Atomic Energy Agency](https://www.iaea.org/resources/nuclear-communicators-toolbox/methods/planning/stakeholder-analysis)
+* [You’re Excited, Not Nervous – The Cut](https://www.thecut.com/2016/03/youre-excited-not-nervous-just-keep-telling-yourself-that.html)
+* [Writing Advice from Matt Stone & Trey Parker @ NYU | MTVU's "Stand In"](https://www.youtube.com/watch?v=vGUNqq3jVLg&t=2s)
+* [You Have Been Lied To by Mike Monteiro (2015)](https://talks.ui-patterns.com/videos/you-have-been-lied-to-mike-monteiro)
+
+On body language:
+* [Clickbait infomercial about confidence featuring Don Draper](https://www.youtube.com/watch?v=KmOAznOQX-g)
+* [TED talk on Body language / Amy Cuddy](https://www.ted.com/talks/amy_cuddy_your_body_language_may_shape_who_you_are)
+
 
