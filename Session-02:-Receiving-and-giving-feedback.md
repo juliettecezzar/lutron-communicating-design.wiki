@@ -8,7 +8,7 @@ Why does feedback matter?
 - Building relationships
 
 How do you receive good feedback?
-- Chiecking your expectations, sorting it later
+- Checking your expectations, sorting it later
 - Signalling openness
 - Controlling anxiety
 - Knowing when to discuss and when to defer
@@ -26,8 +26,8 @@ What does it really mean to listen?
 
 ### Reading, watching, and listening
 Communication
-Two-part series Hidden Brain podcast: [We Need to Talk](https://hiddenbrain.org/podcast/we-need-to-talk/), [The Conversations that Bring us Closer](https://hiddenbrain.org/podcast/the-conversations-that-bring-us-closer/)
-[Supercommunicators (book)](https://charlesduhigg.com/supercommunicators/) by Charles Duhigg
+*Two-part series Hidden Brain podcast: [We Need to Talk](https://hiddenbrain.org/podcast/we-need-to-talk/), [The Conversations that Bring us Closer](https://hiddenbrain.org/podcast/the-conversations-that-bring-us-closer/)
+*[Supercommunicators (book)](https://charlesduhigg.com/supercommunicators/) by Charles Duhigg
 
 Design communication
 * [Articulating Design Decisions (book)](https://www.oreilly.com/library/view/articulating-design-decisions/9781492079217/?_gl=1*v5yjet*_ga*NzE2MDY0NjM3LjE3MzY4ODI4NjU.*_ga_092EL089CH*MTczNjg4Mjg2NC4xLjEuMTczNjg4Mjg4MC40NC4wLjA.)
