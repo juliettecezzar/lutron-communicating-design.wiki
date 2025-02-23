@@ -27,7 +27,8 @@ What does it really mean to listen?
 ### Reading, watching, and listening
 Communication
 * Two-part series Hidden Brain podcast: [We Need to Talk](https://hiddenbrain.org/podcast/we-need-to-talk/), [The Conversations that Bring us Closer](https://hiddenbrain.org/podcast/the-conversations-that-bring-us-closer/)
-*[Supercommunicators (book)](https://charlesduhigg.com/supercommunicators/) by Charles Duhigg
+* [Supercommunicators (book)](https://charlesduhigg.com/supercommunicators/) 
+
 
 Design communication
 * [Why is so much of design school a waste of time?](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
