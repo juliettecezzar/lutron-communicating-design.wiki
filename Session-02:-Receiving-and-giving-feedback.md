@@ -30,4 +30,5 @@ Communication
 *[Supercommunicators (book)](https://charlesduhigg.com/supercommunicators/) by Charles Duhigg
 
 Design communication
+* [Why is so much of design school a waste of time?](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
 * [Articulating Design Decisions (book)](https://www.oreilly.com/library/view/articulating-design-decisions/9781492079217/?_gl=1*v5yjet*_ga*NzE2MDY0NjM3LjE3MzY4ODI4NjU.*_ga_092EL089CH*MTczNjg4Mjg2NC4xLjEuMTczNjg4Mjg4MC40NC4wLjA.)
