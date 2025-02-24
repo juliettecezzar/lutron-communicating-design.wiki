@@ -25,6 +25,11 @@ What does it really mean to listen?
 - How do people know they have been heard?
 
 ### Reading, watching, and listening
+Feedback and critique
+* [Why is so much of design school a waste of time? // Juliette Cezzar](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
+* [How to Get Better at Giving and Receiving Feedback // Julie Zhuo](https://www.youtube.com/watch?v=W1yzMRBGGKU)
+* [Design Critiques at Figma](https://www.figma.com/blog/design-critiques-at-figma/) 
+
 Communication
 * Two-part series Hidden Brain podcast: [We Need to Talk](https://hiddenbrain.org/podcast/we-need-to-talk/), [The Conversations that Bring us Closer](https://hiddenbrain.org/podcast/the-conversations-that-bring-us-closer/)
 * [Supercommunicators (book)](https://charlesduhigg.com/supercommunicators/) 
