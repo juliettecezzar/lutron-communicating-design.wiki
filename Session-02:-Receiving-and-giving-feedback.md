@@ -1,4 +1,4 @@
-# Receiving and giving feedback slides
+# Receiving and giving feedback [slides](https://drive.google.com/file/d/1DSHzHoABfnzECrc4vsrVSLb5dPZswdE0/view?usp=sharing)
 
 _What is the purpose of feedback? What are the limitations and opportunities of speaking to audiences close to our practice vs further away? How can we give effective feedback to vendors, colleagues, and leaders? When we are receiving feedback, what can we do to make sure that it is given honestly, and that we actually get something useful?_
 
