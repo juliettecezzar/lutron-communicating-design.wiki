@@ -27,10 +27,10 @@ What does it really mean to listen?
 ### Reading, watching, and listening
 Feedback and critique
 * [Why is so much of design school a waste of time? // Juliette Cezzar](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
-* [How to Get Better at Giving and Receiving Feedback // Julie Zhuo](https://www.youtube.com/watch?v=W1yzMRBGGKU)
+* [How to Get Better at Giving and Receiving Feedback // Julie Zhuo (video)](https://www.youtube.com/watch?v=W1yzMRBGGKU)
 * [Design Critiques at Figma](https://www.figma.com/blog/design-critiques-at-figma/) 
 * [Discussing Design (book)](https://www.google.com/books/edition/Discussing_Design/O0zrCQAAQBAJ?hl=en&gbpv=0)
-* [How To Give Feedback To Teams That Empower & Engage Creativity](https://www.youtube.com/watch?v=O6Zordo0OXE)
+* [How To Give Feedback To Teams That Empower & Engage Creativity // The Futur (video)](https://www.youtube.com/watch?v=O6Zordo0OXE)
 
 Communication
 * Two-part series Hidden Brain podcast: [We Need to Talk](https://hiddenbrain.org/podcast/we-need-to-talk/), [The Conversations that Bring us Closer](https://hiddenbrain.org/podcast/the-conversations-that-bring-us-closer/)
