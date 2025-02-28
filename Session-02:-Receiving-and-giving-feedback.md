@@ -29,12 +29,13 @@ Feedback and critique
 * [Why is so much of design school a waste of time? // Juliette Cezzar](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
 * [How to Get Better at Giving and Receiving Feedback // Julie Zhuo](https://www.youtube.com/watch?v=W1yzMRBGGKU)
 * [Design Critiques at Figma](https://www.figma.com/blog/design-critiques-at-figma/) 
+* [Discussing Design (book)](https://www.google.com/books/edition/Discussing_Design/O0zrCQAAQBAJ?hl=en&gbpv=0)
 
 Communication
 * Two-part series Hidden Brain podcast: [We Need to Talk](https://hiddenbrain.org/podcast/we-need-to-talk/), [The Conversations that Bring us Closer](https://hiddenbrain.org/podcast/the-conversations-that-bring-us-closer/)
+* [Are you listening? (podcast episode)](https://hiddenbrain.org/podcast/are-you-listening/)
 * [Supercommunicators (book)](https://charlesduhigg.com/supercommunicators/) 
 
 
 Design communication
-* [Why is so much of design school a waste of time?](https://deardesignstudent.com/why-is-so-much-of-design-school-a-waste-of-time-39ec2a1aa7d5)
 * [Articulating Design Decisions (book)](https://www.oreilly.com/library/view/articulating-design-decisions/9781492079217/?_gl=1*v5yjet*_ga*NzE2MDY0NjM3LjE3MzY4ODI4NjU.*_ga_092EL089CH*MTczNjg4Mjg2NC4xLjEuMTczNjg4Mjg4MC40NC4wLjA.)
