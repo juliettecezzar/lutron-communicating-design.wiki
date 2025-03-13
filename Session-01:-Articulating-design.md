@@ -1,4 +1,4 @@
-## Articulating design  [Slides](https://docs.google.com/presentation/d/1UfoQtSdE1phgxoUcgLzRUsVzJIHGuP-IvRDubLxKwBc/edit#slide=id.g13175b3ba1d_0_0)
+## Articulating design  [Slides](https://drive.google.com/file/d/1TfnX6krzi3BN_3ZEpyG7dqdDkpoSE_X0/view?usp=drive_link)
 _What is different about articulating design? Who are we talking to, and in what contexts, and to what end? How do we think about what we show, what we say, and how we respond? How can we understand this kind of presentation as a learned skill and not an inborn "talent"? What communication concepts and frameworks can be most helpful, and when?_
 
 Who are we presenting to? And why?
