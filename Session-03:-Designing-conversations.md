@@ -46,7 +46,7 @@ More people/more formal
 Designing meetings
 * [Workshop Survival Guide (book)](https://www.goodreads.com/book/show/52283670-the-workshop-survival-guide)
 * [The Art of Gathering (book)](https://www.priyaparker.com/book-art-of-gathering)
-* [A Toolkit for Gathering (book)](* [The Art of Gathering (book)](https://www.priyaparker.com/book-art-of-gathering))
+* [A Toolkit for Gathering (book)](https://www.priyaparker.com/book-art-of-gathering))
 * [How to Design Meetings that Work // Matt Cooper-Wright](https://medium.com/learning-in-the-open/how-to-design-meetings-that-work-44493000d74f)
 * [Anatomy of Design Workshops // Slava Shestapolov](https://medium.com/design-bridges/comprehensive-anatomy-of-all-ux-design-thinking-workshops-c416706cd3e2)
 * [UX Design Thinking Toolkit](https://spin.atomicobject.com/ux-design/uxdesign-techniques/)
