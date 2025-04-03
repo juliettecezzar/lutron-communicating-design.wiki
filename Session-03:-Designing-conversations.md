@@ -50,6 +50,7 @@ Designing meetings
 * [How to Design Meetings that Work // Matt Cooper-Wright](https://medium.com/learning-in-the-open/how-to-design-meetings-that-work-44493000d74f)
 * [Anatomy of Design Workshops // Slava Shestapolov](https://medium.com/design-bridges/comprehensive-anatomy-of-all-ux-design-thinking-workshops-c416706cd3e2)
 * [UX Design Thinking Toolkit](https://spin.atomicobject.com/ux-design/uxdesign-techniques/)
+* [RAPID framework for deciding who is in a meeting](https://www.bain.com/insights/rapid-decision-making/)
 
 Negotiating with software
 * [What We're Fighting For / Ed Zitron (crazy long rant)](https://www.wheresyoured.at/what-were-fighting-for/)
